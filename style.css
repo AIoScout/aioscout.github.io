@@ -2006,6 +2006,9 @@ main>.section--panel:not(.hero) {
 
 .news-row__media img {
     width: 100%;
+
+    /* the <img> carries width/height attributes; let the 3 / 2 crop below set the height */
+    height: auto;
     aspect-ratio: 3 / 2;
     object-fit: cover;
     box-shadow: 16px -16px 0 var(--color-ink);
