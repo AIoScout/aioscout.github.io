@@ -1913,7 +1913,7 @@ main>.section--panel:not(.hero) {
     text-align: center;
 }
 
-.faq-cta h3 {
+.faq-cta h2 {
     color: var(--color-ink);
     font-size: 24px;
     font-weight: 600;
@@ -2010,7 +2010,7 @@ main>.section--panel:not(.hero) {
     margin-bottom: 8px;
 }
 
-.news-row__body h3 {
+.news-row__body h2 {
     color: var(--color-black);
     font-size: 24px;
     font-weight: 400;
